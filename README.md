@@ -6,6 +6,8 @@ Copy a skill folder into your agent’s skills directory, then tailor its `SKILL
 
 - [Tech Tracker](tech-tracker/) checks recent releases for changes worth testing.
 - [Elon](elon/) challenges each step in a process and tests what you can safely remove.
+- [Catch Up](catch-up/) summarizes what changed and where to resume.
+- [Delegate First](delegate-first/) sends work straight to your coding agent or orchestrator.
 
 [About CJ](https://verotechcare.com/cj) · [MIT license](LICENSE)
 
