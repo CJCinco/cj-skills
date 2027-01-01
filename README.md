@@ -1,5 +1,9 @@
 # CJ Skills
 
+🚧 **Early preview (v0.1).** I'm still iterating, so expect changes.
+
+These general-purpose skills are designed to work with any AI agent that supports skills.
+
 I’m CJ from Vero Tech Care. I teach AI through one-on-one tutoring and workshops.
 
 Copy a skill folder into your agent’s skills directory, then tailor its `SKILL.md` to your work.
